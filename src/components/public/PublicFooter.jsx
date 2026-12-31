@@ -21,7 +21,7 @@ export function PublicFooter() {
                 href="https://www.facebook.com/share/1A4nRvmQvv/?mibextid=wwXIfr"
                 target="_blank"
                 rel="noreferrer"
-                className="btn btn-sm btn-outline-light rounded-circle p-2 border-opacity-25"
+                className="sf-social-btn"
                 aria-label="Facebook"
               >
                 <Facebook size={16} />
@@ -30,7 +30,7 @@ export function PublicFooter() {
                 href="https://twitter.com"
                 target="_blank"
                 rel="noreferrer"
-                className="btn btn-sm btn-outline-light rounded-circle p-2 border-opacity-25"
+                className="sf-social-btn"
                 aria-label="Twitter"
               >
                 <Twitter size={16} />
@@ -39,7 +39,7 @@ export function PublicFooter() {
                 href="https://www.instagram.com/oxro.in?lqvp=dW42dnZkYjlraDJ5&utm_source=qr"
                 target="_blank"
                 rel="noreferrer"
-                className="btn btn-sm btn-outline-light rounded-circle p-2 border-opacity-25"
+                className="sf-social-btn"
                 aria-label="Instagram"
               >
                 <Instagram size={16} />
@@ -48,7 +48,7 @@ export function PublicFooter() {
                 href="https://www.youtube.com/channel/UC2Kj3PpTc8K5Fh3HW1tUBkw"
                 target="_blank"
                 rel="noreferrer"
-                className="btn btn-sm btn-outline-light rounded-circle p-2 border-opacity-25"
+                className="sf-social-btn"
                 aria-label="YouTube"
               >
                 <Youtube size={16} />
@@ -57,7 +57,7 @@ export function PublicFooter() {
                 href="https://linkedin.com"
                 target="_blank"
                 rel="noreferrer"
-                className="btn btn-sm btn-outline-light rounded-circle p-2 border-opacity-25"
+                className="sf-social-btn"
                 aria-label="LinkedIn"
               >
                 <Linkedin size={16} />
